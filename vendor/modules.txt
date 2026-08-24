@@ -1,4 +1,4 @@
-# github.com/gorilla/websocket v1.4.1
+# github.com/gorilla/websocket v1.5.3
 github.com/gorilla/websocket
 # github.com/laiye-ai/wulai-openapi-sdk-golang v0.0.0-20191015091745-4a68294d742d
 github.com/laiye-ai/wulai-openapi-sdk-golang/services/common
